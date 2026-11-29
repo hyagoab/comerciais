@@ -1,16 +1,20 @@
 {
   "id": "bauducco-natal",
   "publicar_em": "2026-11-29T12:00:00-03:00",
-  "status": "agendado",
+  "status": "programado",
   "obs": "Bauducco Natal v3, aprovada por Hyago em 28/11 ('Os dois aprovados'); legenda, @bauducco, destinos e horário (29/11 12h) aprovados em 29/11 08h25 BRT ('Os dois e a Bauducco'). Reels com abertura padrão (cartão da bauducco) e término; Story com REELS NOVO (opção B); TikTok com a mesma legenda.",
   "reels": {
     "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/13176f2e-c826-485c-90ab-97b9e3c31e74.mp4",
-    "legenda": "COMERCIAL DE NATAL DA BAUDUCCO 🎄 Panetone na mesa e eu fiz o comercial no precinho ❤️\n\nQual marca eu faço depois? Comenta aqui 👇\nMarca a @bauducco pra esse comercial chegar até ela!\n\n#bauducco #comercial #claude #motion #opus"
+    "legenda": "COMERCIAL DE NATAL DA BAUDUCCO 🎄 Panetone na mesa e eu fiz o comercial no precinho ❤️\n\nQual marca eu faço depois? Comenta aqui 👇\nMarca a @bauducco pra esse comercial chegar até ela!\n\n#bauducco #comercial #claude #motion #opus",
+    "post_id": "6b0c0bed943ac5910faaa543"
   },
   "story": {
-    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/3467daea-5e08-494e-927c-2a4a6fe60b9d.mp4"
+    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/3467daea-5e08-494e-927c-2a4a6fe60b9d.mp4",
+    "post_id": "6b0c0befeeca57a526470ff8"
   },
-  "tiktok": {},
+  "tiktok": {
+    "post_id": "6b0c0befb0ca0dabad7c3510"
+  },
   "site": {
     "id": "bauducco-natal",
     "titulo": "Bauducco",
