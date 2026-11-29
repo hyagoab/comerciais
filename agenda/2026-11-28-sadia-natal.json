@@ -1,0 +1,19 @@
+{
+  "id": "sadia-natal",
+  "publicar_em": "2026-11-28T21:20:00-03:00",
+  "status": "agendado",
+  "obs": "Sadia Natal v4, aprovada por Hyago em 28/11 ('Sadia aprovado'); legenda e destinos aprovados às 20h16 ('Os dois aprovados, poste sadia hj'). Reels com abertura padrão (cartão da sadiabrasil) e término; Story com REELS NOVO (opção B); TikTok com a mesma legenda.",
+  "reels": {
+    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/797ef6d0-bb04-4c0d-a3f1-d271ca5ed907.mp4",
+    "legenda": "COMERCIAL DE NATAL DA SADIA 🎄 Peru dourado na mesa e eu fiz o comercial no precinho ❤️\n\nQual marca eu faço depois? Comenta aqui 👇\nMarca a @sadiabrasil pra esse comercial chegar até ela!\n\n#sadia #comercial #claude #motion #opus"
+  },
+  "story": {
+    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/2a3af0db-1cbb-41b5-ab89-e06465523824.mp4"
+  },
+  "site": {
+    "id": "sadia-natal",
+    "titulo": "Sadia",
+    "video": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/d85bac4c-502a-4d89-b18c-88cbbadb0dc0.mp4",
+    "capa": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/07fe0c3b-2390-427b-a251-721b88defda1.jpg"
+  }
+}
