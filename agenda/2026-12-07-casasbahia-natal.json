@@ -1,16 +1,20 @@
 {
   "id": "casasbahia-natal",
   "publicar_em": "2026-12-07T12:00:00-03:00",
-  "status": "agendado",
+  "status": "programado",
   "obs": "Casas Bahia Natal v8. Hyago aprovou a v8 (07/12 07h11) e a legenda e a subida do vídeo (07/12 10h00, \"Sim, pode as duas\").",
   "reels": {
     "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/d8c4152e-686f-4695-a552-6e346a103d60.mp4",
-    "legenda": "COMERCIAL DE NATAL DA CASAS BAHIA 🎁 Presentão no precinho e ainda tem o Baianinho dando tchau 💙\n\nQual marca eu faço depois? Comenta aqui 👇\nMarca a @casasbahia pra esse comercial chegar até ela!\n\n#casasbahia #comercial #claude #motion #opus"
+    "legenda": "COMERCIAL DE NATAL DA CASAS BAHIA 🎁 Presentão no precinho e ainda tem o Baianinho dando tchau 💙\n\nQual marca eu faço depois? Comenta aqui 👇\nMarca a @casasbahia pra esse comercial chegar até ela!\n\n#casasbahia #comercial #claude #motion #opus",
+    "post_id": "6b16af10c932d11fce0d661e"
   },
   "story": {
-    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/e1d34484-0e73-4057-b2df-bf73db2e929c.mp4"
+    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3F16MwtjkpWNaQUtwVwQMNNSblj/e1d34484-0e73-4057-b2df-bf73db2e929c.mp4",
+    "post_id": "6b16af13c932d11fce0d6656"
   },
-  "tiktok": {},
+  "tiktok": {
+    "post_id": "6b16af1316735ffea3c000de"
+  },
   "site": {
     "id": "casasbahia-natal",
     "titulo": "Casas Bahia",
